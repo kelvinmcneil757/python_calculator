@@ -1,0 +1,5 @@
+{"CustomerID":201,"Name":"Frank","Age":29,"Country":"USA","PurchaseAmount":500.0,"PurchaseDate":1680307200000}
+{"CustomerID":202,"Name":"Grace","Age":34,"Country":"Germany","PurchaseAmount":620.35,"PurchaseDate":1681257600000}
+{"CustomerID":203,"Name":"Hannah","Age":42,"Country":"UK","PurchaseAmount":310.75,"PurchaseDate":1683072000000}
+{"CustomerID":204,"Name":"Ian","Age":31,"Country":"Canada","PurchaseAmount":450.5,"PurchaseDate":1684108800000}
+{"CustomerID":205,"Name":"Judy","Age":27,"Country":"Australia","PurchaseAmount":700.1,"PurchaseDate":1685577600000}
